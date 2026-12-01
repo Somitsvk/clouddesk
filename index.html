@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CloudDesk – Smart Project Management Software</title>
+
+<meta name="description"
+content="Manage projects, organize tasks and collaborate with your team using CloudDesk, a modern project management workspace.">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="robots" content="index, follow">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    
+<nav class="navbar">
+
+    <a href="#" class="logo">cloud<span>desk</span></a>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+    <!-- Navigation Links -->
+    <div class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#workflow">How It Works</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-button mobile-cta">
+            Get Started
+        </a>
+    </div>
+
+    <a href="#contact" class="nav-button desktop-cta">
+        Get Started
+    </a>
+
+</nav>
+
+
+    <!-- Main Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+
+            <p class="eyebrow">YOUR TEAM'S WORKSPACE</p>
+
+            <h1>Make Space for
+                <span>Great Work.</span>
+            </h1>
+
+            <p class="hero-description">
+                Bring projects, people and priorities together.
+                Manage your team's work from one connected platform.
+            </p>
+
+            <a href="#features" class="primary-button">
+                Explore Features →
+            </a>
+
+        </div>
+
+        
+<div class="hero-visual">
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+            <h3>CloudDesk</h3>
+
+            <p class="sidebar-active">Overview</p>
+            <p>My Projects</p>
+            <p>My Tasks</p>
+            <p>Team</p>
+        </aside>
+
+        <!-- Main Dashboard -->
+        <div class="dashboard-main">
+
+            <div class="dashboard-header">
+                <div>
+                    <h3>Overview</h3>
+                    <p>Welcome back, Alex!</p>
+                </div>
+
+                <span class="user-avatar">A</span>
+            </div>
+
+            <!-- Statistics -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Projects</p>
+                    <h2>24</h2>
+                    <span>+12% this month</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed Tasks</p>
+                    <h2>86</h2>
+                    <span>+8% this week</span>
+                </div>
+
+            </div>
+
+            <!-- Project Progress -->
+            <div class="project-card">
+                <h4>Website Redesign</h4>
+                <p>Project completion</p>
+
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <span>75% completed</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="features">
+        <h2>Everything Your Team Needs</h2>
+
+        
+<div class="feature-grid">
+
+    <article class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Project Planning</h3>
+        <p>
+            Organise projects, track milestones
+            and keep everything on schedule.
+        </p>
+    </article>
+
+    <article class="feature-card">
+        <div class="feature-icon">✓</div>
+        <h3>Task Management</h3>
+        <p>
+            Manage tasks, deadlines and
+            priorities from one workspace.
+        </p>
+    </article>
+
+    <article class="feature-card">
+        <div class="feature-icon">👥</div>
+        <h3>Team Collaboration</h3>
+        <p>
+            Keep your team connected
+            and work together efficiently.
+        </p>
+    </article>
+
+</div>
+
+    </section>
+
+    <!-- Workflow -->
+    <section id="workflow" class="workflow">
+        <h2>How CloudDesk Works</h2>
+        <p>Plan, organise and complete work together.</p>
+    </section>
+
+    <!-- Contact -->
+   
+<section id="contact" class="contact">
+
+    <h2>Let's Talk About Your Project</h2>
+
+    <p class="contact-description">
+        Have a question? Send us a message.
+    </p>
+
+    <form id="contactForm">
+
+        <div class="form-group">
+            <label for="name">Your Name</label>
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter your name"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                required
+            >
+        </div>
+
+        <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea
+                id="message"
+                placeholder="Write your message..."
+                rows="5"
+                required
+            ></textarea>
+        </div>
+
+        <button type="submit" class="submit-button">
+            Send Message
+        </button>
+
+        <p id="formStatus" role="status" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 CloudDesk. Fictional portfolio project.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
